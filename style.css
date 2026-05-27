@@ -1,0 +1,147 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8f9fa;
+  color: #222;
+}
+header {
+  background: linear-gradient(120deg, #007bff 60%, #00c6ff 100%);
+  color: #fff;
+  padding-bottom: 40px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 10vw 0 10vw;
+}
+.logo {
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav ul li a:hover {
+  color: #ffe082;
+}
+.hero {
+  text-align: center;
+  margin-top: 60px;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+.hero .highlight {
+  color: #ffe082;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+.cta {
+  background: #ffe082;
+  color: #007bff;
+  padding: 12px 32px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: bold;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.cta:hover {
+  background: #fff;
+  color: #007bff;
+}
+section {
+  padding: 60px 10vw;
+  background: #fff;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+section h2 {
+  margin-top: 0;
+  color: #007bff;
+}
+.project-list {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.project {
+  background: #f1f3f6;
+  padding: 24px;
+  border-radius: 12px;
+  flex: 1 1 220px;
+  min-width: 220px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+}
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+button[type="submit"] {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button[type="submit"]:hover {
+  background: #0056b3;
+}
+#formMessage {
+  margin-top: 16px;
+  font-weight: 500;
+}
+footer {
+  text-align: center;
+  padding: 24px 0;
+  background: #222;
+  color: #fff;
+  border-radius: 0 0 16px 16px;
+  margin-top: 40px;
+}
+@media (max-width: 800px) {
+  nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+  section,
+  header {
+    padding-left: 4vw;
+    padding-right: 4vw;
+  }
+  .project-list {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
